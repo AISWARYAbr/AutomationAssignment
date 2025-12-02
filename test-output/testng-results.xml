@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-30T22:57:19 IST" name="Suite" finished-at="2025-11-30T22:57:44 IST" duration-ms="24916">
+    <groups>
+    </groups>
+    <test started-at="2025-11-30T22:57:19 IST" name="Test" finished-at="2025-11-30T22:57:44 IST" duration-ms="24916">
+      <class name="com.PM.TestCases.SignUpTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:19 IST" name="setup" finished-at="2025-11-30T22:57:24 IST" duration-ms="5235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validSignUpTest()[pri:1, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:24 IST" name="validSignUpTest" finished-at="2025-11-30T22:57:28 IST" duration-ms="3558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validSignUpTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:28 IST" name="tearDown" finished-at="2025-11-30T22:57:28 IST" duration-ms="425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:28 IST" name="setup" finished-at="2025-11-30T22:57:32 IST" duration-ms="3578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidSignUpTest()[pri:2, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:32 IST" name="invalidSignUpTest" finished-at="2025-11-30T22:57:33 IST" duration-ms="1393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidSignUpTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:33 IST" name="tearDown" finished-at="2025-11-30T22:57:34 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:34 IST" name="setup" finished-at="2025-11-30T22:57:36 IST" duration-ms="2676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidEmailValidationTest()[pri:3, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:36 IST" name="invalidEmailValidationTest" finished-at="2025-11-30T22:57:38 IST" duration-ms="1582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidEmailValidationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:38 IST" name="tearDown" finished-at="2025-11-30T22:57:38 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:38 IST" name="setup" finished-at="2025-11-30T22:57:42 IST" duration-ms="3383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="shortPasswordValidationTest()[pri:4, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:42 IST" name="shortPasswordValidationTest" finished-at="2025-11-30T22:57:43 IST" duration-ms="1615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shortPasswordValidationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PM.TestCases.SignUpTest@1aafa419]" started-at="2025-11-30T22:57:43 IST" name="tearDown" finished-at="2025-11-30T22:57:44 IST" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.PM.TestCases.SignUpTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
